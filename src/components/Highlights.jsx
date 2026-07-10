@@ -1,7 +1,7 @@
 import { Gift, Shirt } from "lucide-react";
 import { COLORS, PHONE_TEL } from "../constants";
 import CG from "../assets/CG.jpg";
-import TSP from "../assets/TSP.jpg"; // Placeholder for the t-shirt mockup image
+import TSP from "../assets/TSP.jpg";
 
 // The new visual components, styled exactly to match the generated images
 function CorporateGiftingVisual() {
@@ -57,7 +57,7 @@ export default function Highlights() {
               <span className="text-white/80 text-xs font-semibold uppercase tracking-wide mb-1.5 block">Bulk Ready</span>
               <h3 className="text-white text-3xl font-extrabold tracking-tight mb-5 leading-tight max-w-sm">Corporate Gifting</h3>
               <a
-                href={`tel:${PHONE_TEL}`}
+                href="/corporate-gifting"
                 className="inline-flex items-center gap-2.5 text-white font-bold text-sm w-fit rounded-full px-6 py-3 transition-colors duration-200"
                 style={{ background: COLORS.magenta }}
               >
